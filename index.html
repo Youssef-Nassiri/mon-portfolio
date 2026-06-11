@@ -29,8 +29,8 @@
     <style>
         /* Grille de fond style jeu vidéo rétro/tech */
         body {
-            background-color: #0f172a; /* slate-900 */
-            color: #cbd5e1; /* slate-300 */
+            background-color: #0f172a;
+            color: #cbd5e1;
         }
         .bg-grid {
             background-size: 40px 40px;
@@ -52,9 +52,6 @@
         }
         .neon-text {
             text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
-        }
-        .neon-text-purple {
-            text-shadow: 0 0 10px rgba(188, 19, 254, 0.5);
         }
         /* Curseur clignotant style terminal */
         .blinking-cursor {
@@ -79,10 +76,11 @@
             <a href="#start" class="text-2xl font-mono font-bold text-white tracking-widest">
                 YOUSSEF<span class="text-neon-cyan">_</span>
             </a>
-            <nav class="hidden md:flex gap-8 text-sm font-mono text-slate-400">
+            <nav class="hidden md:flex gap-6 text-sm font-mono text-slate-400">
                 <a href="#profil" class="hover:text-neon-cyan transition-colors">&lt;Profil/&gt;</a>
                 <a href="#quetes" class="hover:text-neon-cyan transition-colors">&lt;Quêtes/&gt;</a>
                 <a href="#inventaire" class="hover:text-neon-cyan transition-colors">&lt;Inventaire/&gt;</a>
+                <a href="#cv" class="hover:text-neon-cyan transition-colors">&lt;CV/&gt;</a>
                 <a href="#contact" class="hover:text-neon-cyan transition-colors">&lt;Contact/&gt;</a>
             </nav>
         </div>
@@ -311,8 +309,35 @@
         </div>
     </section>
 
+    <!-- SAUVEGARDE (CV) -->
+    <section id="cv" class="py-20">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-mono font-bold text-white mb-10 border-b-2 border-slate-700 pb-2">
+                <span class="text-neon-cyan">04.</span> Fichier de Sauvegarde (CV)
+            </h2>
+            
+            <div class="neon-card p-6 md:p-8 rounded-xl flex flex-col items-center">
+                <!-- En-tête avec bouton télécharger -->
+                <div class="w-full flex flex-col sm:flex-row justify-between items-center mb-6 gap-4">
+                    <p class="text-slate-400 font-mono">Document : <span class="text-white">CV_Nassiri_Youssef.pdf</span></p>
+                    <a href="./CV_Nassiri_Youssef.pdf" download="CV_Nassiri_Youssef.pdf" class="px-6 py-2 bg-neon-purple text-white font-bold rounded hover:bg-purple-600 transition-colors shadow-[0_0_15px_rgba(188,19,254,0.4)] font-mono flex items-center gap-2">
+                        <span>⬇️</span> TÉLÉCHARGER
+                    </a>
+                </div>
+                
+                <!-- Zone d'affichage du PDF -->
+                <div class="w-full bg-slate-800 rounded-lg border border-slate-600 overflow-hidden" style="height: 600px;">
+                    <!-- La balise iframe permet d'afficher le PDF directement sur le site -->
+                    <iframe src="./CV_Nassiri_Youssef.pdf" class="w-full h-full border-none" title="CV Youssef Nassiri"></iframe>
+                </div>
+                
+                <p class="text-sm text-slate-500 mt-4 font-mono text-center">Si le document ne s'affiche pas sur votre navigateur, utilisez le bouton de téléchargement ci-dessus.</p>
+            </div>
+        </div>
+    </section>
+
     <!-- MULTIJOUEUR (CONTACT) -->
-    <section id="contact" class="py-20 relative">
+    <section id="contact" class="py-20 relative bg-slate-900/50">
         <div class="max-w-3xl mx-auto px-6 text-center">
             <h2 class="text-4xl font-mono font-bold text-white mb-6 neon-text">
                 Prêt à rejoindre votre équipe ?
